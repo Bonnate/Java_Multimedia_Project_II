@@ -1,4 +1,3 @@
-
 public class Product 
 {
 	private String 	mBarcode;
